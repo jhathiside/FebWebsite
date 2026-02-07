@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Be My Valentine 💖</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #ff4d6d;
+            margin-bottom: 30px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 15px 30px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1 id="question">Will you be my Valentine? 💘</h1>
+    <button id="yesBtn" onclick="sayYes()">YES ❤️</button>
+    <button id="noBtn" onclick="sayNo()">NO 💔</button>
+</div>
+
+<script>
+    let yesSize = 20;
+
+    function sayNo() {
+        yesSize += 10;
+        document.getElementById("yesBtn").style.fontSize = yesSize + "px";
+    }
+
+    function sayYes() {
+        document.querySelector(".card").innerHTML = 
+            "<h1>Thank you for saying yessss!!! 💖🥰</h1>";
+    }
+</script>
+
+</body>
+</html>
